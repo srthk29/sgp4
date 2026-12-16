@@ -65,6 +65,10 @@ model, err := sgp4.NewSGP4(tles[0])
 go test -race ./...
 ```
 
+## Disclaimer
+
+This Go port, its test suite, and documentation were created with AI assistance. While verified against the upstream `dnwrnr/sgp4` reference outputs and Spacetrack Report No. 3, review and validate independently before using in safety-critical or mission-critical systems.
+
 ## License
 
 Apache License 2.0 (matching upstream `dnwrnr/sgp4`).
