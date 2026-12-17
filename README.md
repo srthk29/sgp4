@@ -1,5 +1,7 @@
 # sgp4
 
+> **AI Disclaimer:** This Go port, its test suite, and documentation were created with AI assistance using **Anti Gravity CLI** and **gemini-4-hydrogen HIGH**. While verified against the upstream `dnwrnr/sgp4` reference outputs and Spacetrack Report No. 3, review and validate independently before using in safety-critical or mission-critical systems.
+
 Pure Go implementation of the SGP4/SDP4 satellite orbit propagation library, ported from [dnwrnr/sgp4](https://github.com/dnwrnr/sgp4) with zero external dependencies.
 
 ## Requirements
@@ -66,10 +68,6 @@ go test -race ./...
 ```
 
 See [docs/README.md](docs/README.md) for verification results against Spacetrack Report No. 3 (`spacetrk.pdf`) and `dnwrnr/sgp4`.
-
-## Disclaimer
-
-This Go port, its test suite, and documentation were created with AI assistance. While verified against the upstream `dnwrnr/sgp4` reference outputs and Spacetrack Report No. 3, review and validate independently before using in safety-critical or mission-critical systems.
 
 ## License
 
